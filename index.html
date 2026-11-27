@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curriculum – Dott. Giuseppe Di Bello, Odontoiatra</title>
+<meta name="description" content="Curriculum e attestati del Dott. Giuseppe Di Bello, odontoiatra – Studio dentistico, via del Macello 68, Manduria.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{--azzurro:#CBDCEB;--azzurro-scuro:#9DB9D3;--crema:#F3EDE6;--oro:#B8954F;--testo:#2E2A26;--grigio:#6B645C}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Open Sans",system-ui,sans-serif;color:var(--testo);background:var(--crema);line-height:1.6}
+  header{background:var(--azzurro);padding:40px 22px 34px}
+  .wrap{max-width:760px;margin:0 auto}
+  .kicker{font-family:Montserrat,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--oro);font-weight:700;margin:0 0 10px}
+  h1{font-family:Montserrat,sans-serif;font-size:clamp(28px,7vw,40px);line-height:1.15;margin:0 0 8px}
+  .sub{color:var(--grigio);margin:0}
+  main{padding:30px 22px 10px}
+  h2{font-family:Montserrat,sans-serif;font-size:20px;margin:0 0 12px}
+  .card{background:#fff;border-radius:16px;padding:22px;margin-bottom:28px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+  .card p{margin:0 0 12px}.card p:last-child{margin:0}
+  .badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .badges span{background:var(--azzurro);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
+  .grid{display:grid;gap:16px}
+  @media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+  figure{margin:0;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+  figure a{display:block}
+  figure img{display:block;width:100%;height:auto;aspect-ratio:3508/2480;object-fit:cover;background:#eee}
+  figcaption{padding:10px 14px;font-size:14px;font-weight:600}
+  .hint{font-size:13px;color:var(--grigio);margin:-4px 0 14px}
+  footer{padding:24px 22px 40px;font-size:14px;color:var(--grigio)}
+  footer strong{color:var(--testo)}
+  footer a{color:var(--oro)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="kicker">Curriculum</p>
+    <h1>Dott. Giuseppe Di Bello</h1>
+    <p class="sub">Odontoiatra · Implantologia e riabilitazione orale</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card">
+    <h2>Presentazione</h2>
+    <p>Laureato con lode (110/110 e lode) in Odontoiatria e Protesi Dentaria presso l'Università degli Studi di Firenze (sede di Siena), dove ha conseguito anche l'abilitazione all'esercizio della professione. Iscritto all'Albo degli Odontoiatri di Torino (n. 3682).</p>
+    <p>Dopo la laurea si è trasferito a Torino per approfondire la chirurgia orale presso il reparto dell'Ospedale Mauriziano, affiancando a questo percorso attività di volontariato nella protesi dentaria gratuita rivolta a persone fragili e la collaborazione clinica con diversi studi odontoiatrici del territorio.</p>
+    <p>Ricopre il ruolo di direttore sanitario presso una struttura sanitaria a Venaria Reale e svolge attività di consulenza in implantologia a Torino. Approfondisce costantemente le diverse branche dell'odontoiatria attraverso corsi nazionali e internazionali, con particolare attenzione all'implantologia e alle riabilitazioni implantoprotesiche.</p>
+    <div class="badges"><span>Implantologia</span><span>All-on-4</span><span>Chirurgia orale</span><span>Protesi</span><span>Restaurativa</span></div>
+  </section>
+
+  <h2>Attestati</h2>
+  <p class="hint">Tocca un attestato per vederlo a schermo intero.</p>
+  <div class="grid" id="attestati"></div>
+</main>
+
+<footer class="wrap">
+  <p><strong>Studio dentistico Dott. Giuseppe Di Bello</strong><br>Via del Macello, 68 – Manduria</p>
+  <p><a href="curriculum-di-bello.pdf">Versione PDF</a></p>
+</footer>
+
+<script>
+  var titoli = [
+    "Corso annuale teorico-pratico di Endodonzia",
+    "Giornate di aggiornamento in chirurgia orale",
+    "Restauri diretti e indiretti",
+    "Corso di protesi totale su paziente",
+    "Corso teorico-pratico in implantologia",
+    "Corso teorico-pratico di protesi fissa",
+    "Photography Oral Exam – Pitino Education",
+    "All-on-4® Original Protocol – Pitino Education",
+    "Corso di protesi su impianti – Castellani Education",
+    "Dall'incisione periostale alle ricostruzioni ossee con lamina corticale",
+    "Dalla restaurativa alla protesi: l'approccio Think Adhesive",
+    "Dissezione del cavo orale – ICLO",
+    "Da zero all'impero – management fuori dai denti"
+  ];
+  var g = document.getElementById("attestati");
+  titoli.forEach(function (t, i) {
+    var n = String(i + 1).padStart(2, "0"), src = "img/attestato-" + n + ".jpg";
+    g.insertAdjacentHTML("beforeend",
+      '<figure><a href="' + src + '"><img src="' + src + '" alt="Attestato: ' + t + '" loading="lazy" width="1600" height="1131"></a><figcaption>' + t + '</figcaption></figure>');
+  });
+</script>
+</body>
+</html>
