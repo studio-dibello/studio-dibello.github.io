@@ -82,7 +82,7 @@
   ];
   var g = document.getElementById("attestati");
   titoli.forEach(function (t, i) {
-    var n = String(i + 1).padStart(2, "0"), src = "img/attestato-" + n + ".jpg";
+    var n = String(i + 1).padStart(2, "0"), src = "img/attestato-" + n + ".jpg?v=2";
     g.insertAdjacentHTML("beforeend",
       '<figure><a href="' + src + '"><img src="' + src + '" alt="Attestato: ' + t + '" loading="lazy" width="1600" height="1140"></a><figcaption>' + t + '</figcaption></figure>');
   });
