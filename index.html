@@ -28,7 +28,7 @@
   @media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
   figure{margin:0;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.06)}
   figure a{display:block}
-  figure img{display:block;width:100%;height:auto;aspect-ratio:3508/2480;object-fit:cover;background:#eee}
+  figure img{display:block;width:100%;height:auto;background:#f6f6f6}
   figcaption{padding:10px 14px;font-size:14px;font-weight:600}
   .hint{font-size:13px;color:var(--grigio);margin:-4px 0 14px}
   footer{padding:24px 22px 40px;font-size:14px;color:var(--grigio)}
@@ -70,7 +70,7 @@
     "Giornate di aggiornamento in chirurgia orale",
     "Restauri diretti e indiretti",
     "Corso di protesi totale su paziente",
-    "Corso teorico-pratico in implantologia",
+    "Implantologia: pianificazione e tecnica – Nobel Biocare",
     "Corso teorico-pratico di protesi fissa",
     "Photography Oral Exam – Pitino Education",
     "All-on-4® Original Protocol – Pitino Education",
@@ -84,7 +84,7 @@
   titoli.forEach(function (t, i) {
     var n = String(i + 1).padStart(2, "0"), src = "img/attestato-" + n + ".jpg";
     g.insertAdjacentHTML("beforeend",
-      '<figure><a href="' + src + '"><img src="' + src + '" alt="Attestato: ' + t + '" loading="lazy" width="1600" height="1131"></a><figcaption>' + t + '</figcaption></figure>');
+      '<figure><a href="' + src + '"><img src="' + src + '" alt="Attestato: ' + t + '" loading="lazy" width="1600" height="1140"></a><figcaption>' + t + '</figcaption></figure>');
   });
 </script>
 </body>
